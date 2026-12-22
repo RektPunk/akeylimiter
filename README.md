@@ -1,6 +1,4 @@
-<div style="text-align: center;">
-  <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=0047AB&text=akeylimiter&height=120&fontSize=90">
-</div>
+# akeylimiter
 
 **akeylimiter** provides key-based async rate limiting built on [`aiolimiter`](https://github.com/mjpieters/aiolimiter). Each key gets its own limiter, allowing independent rate limits for different users, API keys, or other identifiers.
 
